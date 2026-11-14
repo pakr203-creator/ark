@@ -1,0 +1,102 @@
+{
+	"WBUI2":
+	{
+		"settings":
+		{
+			"openbutton": 4,
+			"hideicon": true,
+			"hideiconafter": 180,
+			"iconurl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Taegeuk.svg/1280px-Taegeuk.svg.png?utm_source=ko.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+			"disableicontext": false,
+			"iconposition": 3,
+			"icontextcolor": 0,
+			"openonstart": true,
+			"openonstartonlynewplayers": true,
+			"updateinterval": 12
+		},
+		"tabs": [
+			{
+				"layout": 1,
+				"buttontext": "환영합니다",
+				"imageurl": "",
+				"content": [
+					{
+						"title": "한국인모여라 서버에 오신걸 환영합니다",
+						"text": "인간닉 금지입니다\r\nF5눌러서 규칙 확인 꼭해주세요"
+					}
+				]
+			},
+			{
+				"layout": 3,
+				"buttontext": "서버 설정",
+				"imageurl": "",
+				"content": [
+					{
+						"title": "플레이어",
+						"text": "[플레이어]\r\n캐릭터 최대레벨 공식과 동일\r\n캐릭터 스탯\r\n추가스탯 4배\r\n제작속도 3배\r\n무게 20배\r\n\r\n[부족]\r\n최대 인원 4명"
+					},
+					{
+						"title": "공룡",
+						"text": "야생 최대레벨 150\r\n야생 스폰 1배\r\n무게스탯 10배\r\n조련 3배\r\n부화 20배\r\n성장 80배\r\n산후조리 0.2배"
+					},
+					{
+						"title": "파밍",
+						"text": "자원채집 4배\r\n낚시품질 2배\r\n보급품질 2배"
+					}
+				]
+			},
+			{
+				"layout": 2,
+				"buttontext": "서버 규칙",
+				"imageurl": "",
+				"content": [
+					{
+						"title": "서버 규칙",
+						"text": "1.) 인간닉,음란닉,특정인 비하닉,인종차별닉 금지\r\n\r\n2.) 공룡유기 금지(자유행동도 유기입니다)\r\n\r\n3.) 어떤 행위든 다른사람에게 피해가 되는일은 금지\r\n\r\n4.) 엔그렘 거래금지 보스&미션은 단일 부족으로만 입장 \r\n연맹도 금지\r\n예) 호버,테크침대.송신기 이런거 거래금지입니다 대신해주는것도 금지입니다\r\n예) 공룡 위치알려주는것도 금지입니다\r\n\r\n5.) 전맵 부족명,부족원은 동일해야합니다\r\n어느맵은 누구랑 또다른맵은 또다른누구랑 안됩니다\r\n\r\n6.) 돌연변이 수치 1이라도 있는공룡 거래금지\r\n다른사람에게 산공룡 다시 되파는일도 금지\r\n\r\n7.) 공룡 거래를 제외한 나머지 양도 수단은 전부 금지\r\n예) 빌려주기,무료나눔,저가 판매(상점보다 절반이하) 금지입니다"
+					},
+					{
+						"title": "건축 규칙",
+						"text": "1.) 테이밍장은 테이밍완료후 즉시 철거\r\n\r\n2.)전체 서버에서 본집은 1곳\r\n본집 규모는 70 X 70 \r\n\r\n3.) 전체 서버 전초는 맵당 1개씩\r\n전초 규모는 최대 15 X 15\r\n\r\n4.)비바리움 \r\n부족당 전체 서버 최대 10개\r\n\r\n5.)가챠 케이지 \r\n부족당 전체서버 최대 10개\r\n\r\n6.)밭\r\n부족당 전체서버 최대 50개\r\n\r\n7.) 보급,유물 텔 공용일경우 추가설치 금지\r\n"
+					}
+				]
+			},
+			{
+				"layout": 1,
+				"buttontext": "서버 팁",
+				"imageurl": "",
+				"content": [
+					{
+						"title": "서버 팁",
+						"text": "F1상점에 30레벨 이전에 뉴비팩 있습니다\r\nF2 배틀패스 초반 진행\r\nF3 퀘스트 일일,주간퀘 깨시면 포인트 금방 법니다\r\n자실은 임플란트에 마우스 5초간 가져다 대시면 자살가능\r\n"
+					}
+				]
+			},
+			{
+				"layout": 1,
+				"buttontext": "후원",
+				"imageurl": "",
+				"content": [
+					{
+						"title": "후원",
+						"text": "후원은 기본적으로 자유입니다\r\n후원금은 서버유지에 도움이 됩니다\r\n후원 혜택\r\n1:1비율로 상점포인트 지급해드립니다\r\n\r\n배틀패스 권한은 별도로 5만원이상 후원시입니다\r\n배틀패스 구매시 주간퀘스트 보상도 상향됩니다\r\n아직 후원서버는 고민중입니다\r\n후원하시고 개인DM 보내주세요\r\n\r\n후원양식\r\n게임닉네임 : \r\n보내신 이름 : \r\n보내신 금액 :\r\n상점 ID : F1눌러보시면 우측하단에 있는 ID 사진찍어서 같이보내주세요\r\n\r\n후원방법은\r\n\r\n우리은행\r\n\r\n1002-853-709518\r\n\r\n예금주 박윤규 \r\n"
+					}
+				]
+			}
+		],
+		"links": [
+			{
+				"text": "Discord",
+				"url": "https://discord.gg/HWkzMGkMjU"
+			},
+			{
+				"text": "Ark Wiki",
+				"url": "https://wikily.gg/ko/ark-survival-ascended"
+			},
+			{
+				"text": "CurseForge",
+				"url": "https://www.curseforge.com/ark-survival-ascended/mods/wbui2"
+			}
+		],
+		"version": 2
+	}
+}
